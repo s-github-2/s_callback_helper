@@ -1,0 +1,12 @@
+
+Publish only this folder to GitHub Pages:
+
+Create a new empty GitHub repo (for example schwab-callback-helper).
+In terminal, run from your workspace root:
+
+
+git -C .\github_Page add .
+git -C .\github_Page commit -m "Initial Schwab callback helper page"
+git -C .\github_Page branch -M main
+git -C .\github_Page remote add origin https://github.com/<your-username>/schwab-callback-helper.git
+git -C .\github_Page push -u origin main
